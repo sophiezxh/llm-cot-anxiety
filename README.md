@@ -5,10 +5,10 @@ Conducted as part of the University of Iowa's SSTP 2025, in collaboration with t
 
 ## 🧠 Interpretable LLM Reasoning for Mental Health Text Classification
 
-This repository contains the code, results, and analysis from the research projec on the interpretability of large language models (LLMs) in mental health applications, with a focus on anxiety classification from Reddit posts.
+This repository contains the code, results, and analysis from the research project on the interpretability of large language models (LLMs) in mental health applications, with a focus on anxiety classification from Reddit posts.
 
-**Author**: Sophie Zhang — SSTP 2025 Researcher, Shanghai High School International Division Class of 2026   
-📧 Contact: szhang194@uiowa.edu
+**Author**: Sophie Zhang — SSTP 2025 Researcher, now at Carnegie Mellon University (Class of 2029)   
+📧 Contact: szhang4@andrew.cmu.edu
 
 ## ⚙️ Project Setup
 
